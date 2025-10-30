@@ -1,0 +1,131 @@
+{
+box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f6f7fb;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+ 
+main {
+  background: #fff;
+  width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 30px 25px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 25px;
+}
+
+ 
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+ 
+#listaUsuarios {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+ 
+.user-card {
+  background: #f8f9fa;
+  padding: 12px 15px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.user-card p {
+  margin: 0;
+}
+
+.user-card strong {
+  color: #222;
+}
+
+ 
+.user-card button {
+  background: #e74c3c;
+  border: none;
+  color: white;
+  padding: 6px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: fit-content;
+}
+
+.user-card button:first-of-type {
+  background: #f1c40f;
+  color: #333;
+}
+
+.user-card button:first-of-type:hover {
+  background: #d4ac0d;
+}
+
+.user-card button:last-of-type:hover {
+  background: #c0392b;
+}
+
+ 
+@media (max-width: 600px) {
+  main {
+    width: 90%;
+    padding: 20px;
+  }
+
+  input, button {
+    font-size: 14px;
+  }
+}
